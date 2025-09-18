@@ -1,0 +1,2 @@
+CreditScore,Geography (0/1/2),Gender (0/1),Age,Tenure,Balance,NumOfProducts,HasCrCard (0/1),IsActiveMember (0/1),EstimatedSalary,Prediction,timestamp
+0,0,0,0,0,0,0,0,0,0,,2025-09-18 08:32:02.854830
